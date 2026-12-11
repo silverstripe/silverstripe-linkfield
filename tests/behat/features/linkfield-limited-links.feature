@@ -25,14 +25,14 @@ Feature: Validate limits applied to MultiLinkField are respected
     Then I should not see "You have reached the maximum number of links"
     # create first link
     When I click on the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder button.link-picker__menu-toggle" element
-    And I click on the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-item:nth-of-type(4)" element
+    And I click on the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-item:nth-child(4)" element
     And I wait for 5 seconds until I see the ".modal-header" element
     And I fill in "Email" with "email@example.com"
     And I press the "Create link" button
     Then I should not see "You have reached the maximum number of links"
     # create second link - limit is 2 total links
     When I click on the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder button.link-picker__menu-toggle" element
-    And I click on the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-item:nth-of-type(4)" element
+    And I click on the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-item:nth-child(4)" element
     And I wait for 5 seconds until I see the ".modal-header" element
     And I fill in "Email" with "email2@example.com"
     And I press the "Create link" button
@@ -49,8 +49,8 @@ Feature: Validate limits applied to MultiLinkField are respected
     And I click on "Link Page" in the tree
     # create first link
     When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] button.link-picker__menu-toggle" element
-    Then I should see "Link to external URL" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(3)" element
-    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(3)" element
+    Then I should see "Link to external URL" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(3)" element
+    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(3)" element
     And I wait for 5 seconds until I see the ".modal-header" element
     Then I fill in "LinkText" with "External URL"
     And I fill in "ExternalUrl" with "https://www.example.com"
@@ -58,8 +58,8 @@ Feature: Validate limits applied to MultiLinkField are respected
     Then I should not see "You have reached the maximum number of links"
     # create second link - limit is 2 total links
     When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] button.link-picker__menu-toggle" element
-    Then I should see "Link to external URL" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(3)" element
-    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(3)" element
+    Then I should see "Link to external URL" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(3)" element
+    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(3)" element
     And I wait for 5 seconds until I see the ".modal-header" element
     Then I fill in "LinkText" with "External URL"
     And I fill in "ExternalUrl" with "https://www.example.org"

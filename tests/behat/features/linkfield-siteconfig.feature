@@ -21,8 +21,8 @@ I want to add links to SiteConfig which has a slightly different EditForm to Sit
 
     # Saving populated fields works
     When I click on the "[data-field-id='Form_EditForm_HasOneLink'] button" element
-    Then I should see "Phone number" in the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-of-type(3)" element
-    When I click on the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-of-type(3)" element
+    Then I should see "Phone number" in the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-child(3)" element
+    When I click on the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-child(3)" element
     And I wait for 5 seconds
     Then I should see "Phone number" in the ".modal-header" element
     Then I fill in "LinkText" with "Phone"
@@ -32,8 +32,8 @@ I want to add links to SiteConfig which has a slightly different EditForm to Sit
     And I wait for 2 seconds
 
     When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] button" element
-    Then I should see "Phone number" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(5)" element
-    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(5)" element
+    Then I should see "Phone number" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(5)" element
+    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(5)" element
     And I wait for 5 seconds
     Then I should see "Phone number" in the ".modal-header" element
     Then I fill in "LinkText" with "Phone"
