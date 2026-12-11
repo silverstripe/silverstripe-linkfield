@@ -23,8 +23,8 @@ I want to add links to pages, files, external URLs, email addresses and phone nu
     And I should not see a "#Form_EditForm_action_publish.btn-primary" element
     # Create email link in single LinkField
     When I click on the "[data-field-id='Form_EditForm_HasOneLink'] button" element
-    Then I should see "Link to email address" in the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-of-type(2)" element
-    When I click on the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-of-type(2)" element
+    Then I should see "Link to email address" in the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-child(2)" element
+    When I click on the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-child(2)" element
     And I wait for 3 seconds
     Then I should see "Link to email address" in the ".modal-header" element
     Then I fill in "LinkText" with "Email link"
@@ -50,8 +50,8 @@ I want to add links to pages, files, external URLs, email addresses and phone nu
     And I should not see a "#Form_EditForm_action_publish.btn-primary" element
     # Create PhoneLink in MultiLinkField
     When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] button" element
-    Then I should see "Phone number" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(5)" element
-    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(5)" element
+    Then I should see "Phone number" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(5)" element
+    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(5)" element
     And I wait for 3 seconds
     Then I should see "Phone number" in the ".modal-header" element
     Then I fill in "LinkText" with "Phone"

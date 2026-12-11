@@ -21,39 +21,39 @@ Feature: Create Links in LinkField and MultiLinkField
     When I click on the "[data-field-id='Form_EditForm_HasOneLink'] button" element
     Then I should see the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-menu.show" element
 
-    And I should see the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-of-type(1) .font-icon-page" element
-    And I should see "Page on this site" in the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-of-type(1)" element
+    And I should see the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-child(1) .font-icon-page" element
+    And I should see "Page on this site" in the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-child(1)" element
 
-    And I should see the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-of-type(2) .font-icon-p-mail" element
-    And I should see "Link to email address" in the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-of-type(2)" element
+    And I should see the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-child(2) .font-icon-p-mail" element
+    And I should see "Link to email address" in the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-child(2)" element
 
-    And I should see the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-of-type(3) .font-icon-mobile" element
-    And I should see "Phone number" in the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-of-type(3)" element
+    And I should see the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-child(3) .font-icon-mobile" element
+    And I should see "Phone number" in the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-child(3)" element
 
   Scenario: Link type dropdown has correct values for multi linkfield (full list)
     When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] button" element
     Then I should see the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-menu.show" element
 
-    And I should see the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(1) .font-icon-page" element
-    And I should see "Page on this site" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(1)" element
+    And I should see the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(1) .font-icon-page" element
+    And I should see "Page on this site" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(1)" element
 
-    And I should see the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(2) .font-icon-image" element
-    And I should see "Link to a file" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(2)" element
+    And I should see the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(2) .font-icon-image" element
+    And I should see "Link to a file" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(2)" element
 
-    And I should see the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(3) .font-icon-external-link" element
-    And I should see "Link to external URL" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(3)" element
+    And I should see the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(3) .font-icon-external-link" element
+    And I should see "Link to external URL" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(3)" element
 
-    And I should see the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(4) .font-icon-p-mail" element
-    And I should see "Link to email address" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(4)" element
+    And I should see the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(4) .font-icon-p-mail" element
+    And I should see "Link to email address" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(4)" element
 
-    And I should see the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(5) .font-icon-mobile" element
-    And I should see "Phone number" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(5)" element
+    And I should see the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(5) .font-icon-mobile" element
+    And I should see "Phone number" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(5)" element
 
   Scenario: Create and manipulate links
     # Test that user can create email link in single LinkField
     When I click on the "[data-field-id='Form_EditForm_HasOneLink'] button" element
-    Then I should see "Link to email address" in the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-of-type(2)" element
-    When I click on the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-of-type(2)" element
+    Then I should see "Link to email address" in the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-child(2)" element
+    When I click on the "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-child(2)" element
     And I wait for 5 seconds
     Then I should see "Link to email address" in the ".modal-header" element
     Then I fill in "LinkText" with "Email link"
@@ -65,7 +65,7 @@ Feature: Create Links in LinkField and MultiLinkField
     # Create SiteTreeLink in MultiLinkField
     When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] button" element
     Then I should see "Page on this site" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-menu.show" element
-    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(1)" element
+    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(1)" element
     Then I should see "Page on this site" in the ".modal-header" element
     And I wait for 2 seconds
     And I press the "Create link" button
@@ -79,8 +79,8 @@ Feature: Create Links in LinkField and MultiLinkField
 
     # Create ExternalLink in MultiLinkField
     When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] button" element
-    Then I should see "Link to external URL" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(3)" element
-    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(3)" element
+    Then I should see "Link to external URL" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(3)" element
+    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(3)" element
     And I wait for 5 seconds
     Then I should see "Link to external URL" in the ".modal-header" element
     Then I fill in "LinkText" with "External URL"
@@ -94,8 +94,8 @@ Feature: Create Links in LinkField and MultiLinkField
 
     # Create PhoneLink in MultiLinkField
     When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] button" element
-    Then I should see "Phone number" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(5)" element
-    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(5)" element
+    Then I should see "Phone number" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(5)" element
+    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(5)" element
     And I wait for 5 seconds
     Then I should see "Phone number" in the ".modal-header" element
     Then I fill in "LinkText" with "Phone"
@@ -107,8 +107,8 @@ Feature: Create Links in LinkField and MultiLinkField
     # Create FileLink in MultiLinkField
 
     When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] button" element
-    Then I should see "Link to a file" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(2)" element
-    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(2)" element
+    Then I should see "Link to a file" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(2)" element
+    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(2)" element
     And I wait for 5 seconds
     Then I should see "Link to a file" in the ".modal-header" element
     And I should see "Open in new window" in the ".modal-content" element
@@ -136,19 +136,19 @@ Feature: Create Links in LinkField and MultiLinkField
     And I should see "Draft" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link--is-first" element
 
     # Second link in multi link field
-    And I should see "External URL" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-of-type(2)" element
-    And I should see "https://www.silverstripe.org" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-of-type(2)" element
-    And I should see "Draft" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-of-type(2)" element
+    And I should see "External URL" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-child(2)" element
+    And I should see "https://www.silverstripe.org" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-child(2)" element
+    And I should see "Draft" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-child(2)" element
 
     # Third link in multi link field
-    And I should see "Phone number" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-of-type(3)" element
-    And I should see "12345678" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-of-type(3)" element
-    And I should see "Draft" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-of-type(3)" element
+    And I should see "Phone number" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-child(3)" element
+    And I should see "12345678" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-child(3)" element
+    And I should see "Draft" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-child(3)" element
 
     # Fourth link in multi link field
-    And I should see "Link to a file" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-of-type(4)" element
-    And I should see "File1" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-of-type(4)" element
-    And I should see "Draft" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-of-type(4)" element
+    And I should see "Link to a file" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-child(4)" element
+    And I should see "File1" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-child(4)" element
+    And I should see "Draft" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-child(4)" element
 
     # Test that user can publish the page with links
 
@@ -188,8 +188,8 @@ Feature: Create Links in LinkField and MultiLinkField
 
   Scenario: Create file link with nested redux form
     When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] button" element
-    Then I should see "Link to a file" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(2)" element
-    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(2)" element
+    Then I should see "Link to a file" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(2)" element
+    When I click on the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(2)" element
     And I wait for 5 seconds
     Then I should see "Link to a file" in the ".modal-header" element
     And I should see "Open in new window" in the ".modal-content" element
@@ -233,7 +233,7 @@ Feature: Create Links in LinkField and MultiLinkField
 
     # Then add the first link (email link) to the multi link field
     Then I click on the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] button" element
-    And I click on the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] .dropdown-item:nth-of-type(4)" element
+    And I click on the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] .dropdown-item:nth-child(4)" element
     And I wait for 5 seconds
     Then I fill in "LinkText" with "Email link"
     And I fill in "Email" with "email@example.com"
@@ -242,7 +242,7 @@ Feature: Create Links in LinkField and MultiLinkField
 
     # Then add the second link (phone link) to the multi link field
     Then I click on the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] button" element
-    And I click on the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] .dropdown-item:nth-of-type(5)" element
+    And I click on the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] .dropdown-item:nth-child(5)" element
     And I wait for 5 seconds
     Then I fill in "LinkText" with "Phone"
     And I fill in "Phone" with "12345678"
@@ -263,9 +263,9 @@ Feature: Create Links in LinkField and MultiLinkField
     And I should see "https://www.silverstripe.org" in the "[data-field-id='Form_ItemEditForm_CompanyWebSiteLink'] .link-picker__link" element
 
     # Check links are present - multi link 1
-    And I should see "Email link" in the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] .link-picker__link:nth-of-type(1)" element
-    And I should see "email@example.com" in the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] .link-picker__link:nth-of-type(1)" element
+    And I should see "Email link" in the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] .link-picker__link:nth-child(1)" element
+    And I should see "email@example.com" in the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] .link-picker__link:nth-child(1)" element
 
     # Check links are present - multi link 2
-    And I should see "Phone number" in the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] .link-picker__link:nth-of-type(2)" element
-    And I should see "12345678" in the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] .link-picker__link:nth-of-type(2)" element
+    And I should see "Phone number" in the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] .link-picker__link:nth-child(2)" element
+    And I should see "12345678" in the "[data-field-id='Form_ItemEditForm_ManyCompanyWebSiteLink'] .link-picker__link:nth-child(2)" element

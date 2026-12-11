@@ -59,7 +59,7 @@ Feature: Accessibility Tests
 
     When I focus on the "[data-field-id='Form_EditForm_HasOneLink'] button" element
     And I press the "Enter" key globally
-    Then the active element should be "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-of-type(1)"
+    Then the active element should be "[data-field-id='Form_EditForm_HasOneLink'] .dropdown-item:nth-child(1)"
     When I press the "Enter" key globally
     And I wait for 2 seconds
     Then I should see "Page on this site" in the ".modal-header" element
@@ -101,7 +101,7 @@ Feature: Accessibility Tests
     And I should see "Page on this site" in the "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-menu.show" element
     And I press the "Down" key globally
     And I press the "Down" key globally
-    Then the active element should be "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-of-type(3)"
+    Then the active element should be "[data-field-id='Form_EditForm_HasManyLinks'] .dropdown-item:nth-child(3)"
     And I press the "Enter" key globally
     Then I should see "Link to external URL" in the ".modal-header" element
     And I press the "Tab" key globally
@@ -126,13 +126,13 @@ Feature: Accessibility Tests
     And I press the "Down" key globally
     And I press the "Enter" key globally
     Then I should see "Email Link" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link--is-first" element
-    And I should see "External Link" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-of-type(2)" element
+    And I should see "External Link" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-child(2)" element
     And I should see "Page Link 1" in the "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link--is-last" element
 
     # Test user can delete the link
 
     Then I press the "Tab" key globally
-    Then the active element should be "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-of-type(3) .link-picker__delete"
+    Then the active element should be "[data-field-id='Form_EditForm_HasManyLinks'] .link-picker__link:nth-child(3) .link-picker__delete"
     And I press the "Enter" key and confirm the dialog
     And I wait for 3 seconds
     Then I should not see "Page Link 1" in the "[data-field-id='Form_EditForm_HasManyLinks']" element

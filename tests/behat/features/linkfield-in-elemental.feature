@@ -25,8 +25,8 @@ I want to be able to work with LinkField and MultiLinkField in Elemental Block
 
     When I click on the "#Form_ElementForm_1_PageElements_1_OneLink_Holder button" element
     Then I should see the "#Form_ElementForm_1_PageElements_1_OneLink_Holder .dropdown-menu.show" element
-    And I should see "Link to email address" in the "#Form_ElementForm_1_PageElements_1_OneLink_Holder .dropdown-item:nth-of-type(2)" element
-    When I click on the "#Form_ElementForm_1_PageElements_1_OneLink_Holder .dropdown-item:nth-of-type(2)" element
+    And I should see "Link to email address" in the "#Form_ElementForm_1_PageElements_1_OneLink_Holder .dropdown-item:nth-child(2)" element
+    When I click on the "#Form_ElementForm_1_PageElements_1_OneLink_Holder .dropdown-item:nth-child(2)" element
     And I wait for 5 seconds
     Then I should see "Link to email address" in the ".modal-header" element
     Then I fill in "LinkText" with "Email link"
@@ -40,8 +40,8 @@ I want to be able to work with LinkField and MultiLinkField in Elemental Block
 
     When I click on the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder button" element
     Then I should see the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-menu.show" element
-    And I should see "Page on this site" in the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-item:nth-of-type(1)" element
-    When I click on the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-item:nth-of-type(1)" element
+    And I should see "Page on this site" in the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-item:nth-child(1)" element
+    When I click on the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-item:nth-child(1)" element
     Then I should see "Page on this site" in the ".modal-header" element
     And I wait for 2 seconds
     Then I fill in "LinkText" with "About Us"
@@ -55,8 +55,8 @@ I want to be able to work with LinkField and MultiLinkField in Elemental Block
 
     When I click on the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder button" element
     Then I should see the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-menu.show" element
-    And I should see "Phone number" in the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-item:nth-of-type(5)" element
-    When I click on the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-item:nth-of-type(5)" element
+    And I should see "Phone number" in the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-item:nth-child(5)" element
+    When I click on the "#Form_ElementForm_1_PageElements_1_ManyLinks_Holder .dropdown-item:nth-child(5)" element
     And I wait for 5 seconds
     Then I should see "Phone number" in the ".modal-header" element
     Then I fill in "LinkText" with "Phone"
