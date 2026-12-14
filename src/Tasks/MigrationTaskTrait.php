@@ -19,8 +19,6 @@ use SilverStripe\ORM\DataObject;
 use SilverStripe\ORM\DataObjectSchema;
 use SilverStripe\ORM\DB;
 use SilverStripe\ORM\Queries\SQLUpdate;
-use SilverStripe\Versioned\ChangeSet;
-use SilverStripe\Versioned\ChangeSetItem;
 use SilverStripe\Versioned\Versioned;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
@@ -37,8 +35,9 @@ trait MigrationTaskTrait
      */
     private static array $classes_that_are_not_link_owners = [
         // Skip models that are used for internal tracking purposes and cannot own links
-        ChangeSet::class,
-        ChangeSetItem::class,
+        // These classes are in silverstripe/campaign-admin, which might not be installed
+        'SilverStripe\\CampaignAdmin\\ChangeSet',
+        'SilverStripe\\CampaignAdmin\\ChangeSetItem',
         WYSIWYGFileLink::class,
         WYSIWYGSiteTreeLink::class,
     ];
